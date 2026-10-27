@@ -73,14 +73,6 @@
   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ElmanCod110&layout=compact&hide_border=true&bg_color=0D1117&title_color=10B981&text_color=c9d1d9" width="48%" />
 </div>
 
-<br/>
-
-<div align="center">
-  <a href="https://star-history.com/#ElmanCod110/Encryption-tool&Date">
-    <img src="https://api.star-history.com/svg?repos=ElmanCod110/Encryption-tool&type=Date&theme=dark" alt="Star History Chart" width="80%" />
-  </a>
-</div>
-
 ## 🚀 Featured Project
 
 <div align="center">
